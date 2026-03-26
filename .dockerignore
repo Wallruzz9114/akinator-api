@@ -1,0 +1,17 @@
+# =============================================================================
+# .dockerignore — Excludes files from the Docker build context
+# Keeps the image lean and prevents secrets from leaking into the image
+# =============================================================================
+
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.git/
+.gitignore
+.env
+*.md
+tests/
